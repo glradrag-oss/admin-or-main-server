@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Madaba shakawah</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+    background:#0d1b2a;
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00b4d8;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero-content button{
+    padding:15px 35px;
+    border:none;
+    background:#00b4d8;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-content button:hover{
+    background:#0077b6;
+}
+
+/* SERVICES */
+
+.services{
+    padding:80px 50px;
+    text-align:center;
+}
+
+.services h2{
+    font-size:40px;
+    margin-bottom:50px;
+    color:#0d1b2a;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.service-box:hover{
+    transform:translateY(-10px);
+}
+
+.service-box i{
+    font-size:50px;
+    color:#00b4d8;
+    margin-bottom:20px;
+}
+
+.service-box h3{
+    margin-bottom:15px;
+    color:#0d1b2a;
+}
+
+.service-box p{
+    color:#555;
+}
+
+/* REQUEST FORM */
+
+.request-section{
+    padding:80px 50px;
+    background:white;
+}
+
+.request-section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+    color:#0d1b2a;
+}
+
+.request-form{
+    max-width:800px;
+    margin:auto;
+}
+
+.request-form input,
+.request-form select,
+.request-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.request-form textarea{
+    height:150px;
+    resize:none;
+}
+
+.request-form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#00b4d8;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.request-form button:hover{
+    background:#0077b6;
+}
+
+/* TRACKING */
+
+.track-section{
+    padding:80px 50px;
+    text-align:center;
+}
+
+.track-section h2{
+    font-size:40px;
+    margin-bottom:30px;
+    color:#0d1b2a;
+}
+
+.track-box{
+    max-width:600px;
+    margin:auto;
+}
+
+.track-box input{
+    width:100%;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    margin-bottom:20px;
+}
+
+.track-box button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#0d1b2a;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0d1b2a;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+.hero-content h2{
+    font-size:35px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<h1>شكاوى بلدية مادبا </h1>
+
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#services">خدمات</a>
+<a href="#request">تقديم الطلب</a>
+<a href="#track">تتبع طلب</a>
+<a href="#contact">اقتراحات وشكاوى </a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>موقع بلدية مادبا الكبرى الخاص بالشكاوى</h2>
+
+<p>
+قدم شكوى الان باي مكان يتبع جغرافيا لبلدية مادبا الكبرى
+</p>
+
+<button>تقديم شكوى</button>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<h2>اختر خدمة</h2>
+
+<div class="service-grid">
+
+<div class="service-box">
+<i class="fa-solid fa-print"></i>
+<h3>الدائرة الصحية</h3>
+<p>تعيينات عمال الوطن </p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-pen-ruler"></i>
+<h3>التنظيم</h3>
+<p>رقم الحوض والقطعة </p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-image"></i>
+<h3>العطاءات</h3>
+<p>السوق الشعبي</p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-gear"></i>
+<h3>الخلطات الاسفلتية</h3>
+<p>المناطق مثلا و اسماء الشوارع</p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-truck"></i>
+<h3>الشوارع والطرق</h3>
+<p>اسماء الشوارع و الشارع السياحي</p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-camera"></i>
+<h3>قسم الانارة والكهرباء</h3>
+<p>الاعمدة و وحدات الانارة</p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-laptop"></i>
+<h3>قسم البيئة</h3>
+<p>عمال النظافة </p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-mobile"></i>
+<h3>قسم مكافحة الحشرات</h3>
+<p>الرش السائل </p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-palette"></i>
+<h3>قسم مكافحة القوارض</h3>
+<p>طلب سموم خاصة للفاران</p>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-layer-group"></i>
+<h3>خدمات اخرى</h3>
+<p>anything pop up on mind</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- REQUEST FORM -->
+
+<section class="request-section" id="request">
+
+<h2>ارسل الشكوى</h2>
+
+<form class="request-form">
+
+<input type="text" placeholder="الاسم" required>
+
+<input type="tel" placeholder="رقم الهاتف" required>
+
+<input type="text" placeholder="الرقم الوطني" required>
+
+<select required>
+
+<option value="">اختر خدمة</option>
+<option>Service 1</option>
+<option>Service 2</option>
+<option>Service 3</option>
+<option>Service 4</option>
+<option>Service 5</option>
+<option>Service 6</option>
+<option>Service 7</option>
+<option>Service 8</option>
+<option>Service 9</option>
+<option>Service 10</option>
+
+</select>
+
+<textarea placeholder="اضف شرح عن الشكوى"></textarea>
+
+<input type="file" multiple>
+
+<button type="submit">ارسال</button>
+
+</form>
+
+</section>
+
+<!-- TRACK -->
+
+<section class="track-section" id="track">
+
+<h2>تتبع طلبك الان</h2>
+
+<div class="track-box">
+
+<input type="text" placeholder="ادخل رقم الطلب هنا">
+
+<button>ارسال</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+
+<h3>موقع بلدية مادبا الكبرى الرسمي</h3>
+
+<p>Email: www.madaba.shakawah.com</p>
+
+<p>Phone: +962XXXXXXXXX</p>
+
+<p>© جميع الحقوق محفوضة</p>
+
+</footer>
+
+</body>
+</html>
